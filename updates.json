@@ -1,5 +1,5 @@
 {
-    "apkUrl":  "https://github.com/tenmuniz/munizmaps-app/releases/download/1.2.4/MunizMaps-1.2.4.apk",
-    "notas":  "A permissao de notificacao agora e pedida na abertura do app, nao no instante de iniciar a viagem. O servico do cartao e todo protegido: se o Android recusar, a navegacao segue. O cartao sobe 1 s depois do mapa.",
-    "versao":  "1.2.4"
+    "apkUrl":  "https://github.com/tenmuniz/munizmaps-app/releases/download/1.2.5/MunizMaps-1.2.5.apk",
+    "notas":  "O cartao da viagem agora comeca DESLIGADO. Configuracoes ganhou o botao Testar o cartao agora (5 s), que sobe o cartao sem mapa e sem rota: se o app fechar ali, o culpado esta provado.",
+    "versao":  "1.2.5"
 }
