@@ -1,5 +1,5 @@
 {
-    "apkUrl":  "https://github.com/tenmuniz/munizmaps-app/releases/download/1.2.6/MunizMaps-1.2.6.apk",
-    "notas":  "Cartao da viagem refeito: notificacao padrao do Android, sem layout proprio, que era o que derrubava o app no HyperOS. Encerrar a viagem nao prende mais o app: a saida da navegacao e protegida passo a passo.",
-    "versao":  "1.2.6"
+    "apkUrl":  "https://github.com/tenmuniz/munizmaps-app/releases/download/1.2.7/MunizMaps-1.2.7.apk",
+    "notas":  "Agora o app pergunta o seu rumo. Se você abrir o app já no meio do rio, ele olha para onde o barco está apontando e pergunta: \"você está indo para Muaná?\". Quando o rumo é parecido com outra travessia — Muaná e Ponta de Pedras saem quase do mesmo canto — a outra linha aparece como opção para você trocar com um toque. Confirmando, a rota é traçada de onde você está e a navegação começa sozinha.\n\nTambém vai junto o conserto do cartão de viagem que fechava o app, e a navegação que agora encerra e recomeça sem travar.\n",
+    "versao":  "1.2.7"
 }
