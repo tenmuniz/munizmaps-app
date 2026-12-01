@@ -1,5 +1,5 @@
 {
-    "apkUrl":  "https://github.com/tenmuniz/munizmaps-app/releases/download/1.2.2/MunizMaps-1.2.2.apk",
-    "notas":  "Se o app fechar ao iniciar a navegacao, ele agora abre a proxima vez em modo leve (sem 3D, sem baleias/boias, camera sem animacao) e depois em modo minimo. O Sobre mostra o passo exato onde fechou e a versao instalada.",
-    "versao":  "1.2.2"
+    "apkUrl":  "https://github.com/tenmuniz/munizmaps-app/releases/download/1.2.3/MunizMaps-1.2.3.apk",
+    "notas":  "Configuracoes ganharam duas valvulas: desligar o cartao da viagem e ligar o mapa leve. Quando o app fecha ao iniciar a navegacao, ele abre o Sobre sozinho na proxima vez mostrando o passo e a versao.",
+    "versao":  "1.2.3"
 }
