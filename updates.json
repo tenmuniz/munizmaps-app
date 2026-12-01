@@ -1,5 +1,5 @@
 {
-    "apkUrl":  "https://github.com/tenmuniz/munizmaps-app/releases/download/1.2.0/MunizMaps-1.2.0.apk",
-    "notas":  "Viagem gravada metro a metro: o app aprende a agua por onde o barco passou e deixa de cortar caminho por cima de ilha. A rota sai do porto andando, sem salto de 1,5 km por terra. Fim das 94 h de chegada (velocidade parada nao conta mais). Pilula do topo virou \u0027Baia mansa\u0027 e a previsao de mar, vento e chuva se renova sozinha a cada 5 minutos, ao andar 3 km e ao voltar para a tela.",
-    "versao":  "1.2.0"
+    "apkUrl":  "https://github.com/tenmuniz/munizmaps-app/releases/download/1.2.1/MunizMaps-1.2.1.apk",
+    "notas":  "Correcao do fechamento ao iniciar a navegacao: o cartao da viagem e o servico do Android agora nao podem derrubar o app (se recusarem, a navegacao segue na tela), o recalculo de rota tem trava de 8 s e o roteador reaproveita memoria. Se o app ainda fechar, o Sobre mostra em que passo parou.",
+    "versao":  "1.2.1"
 }
