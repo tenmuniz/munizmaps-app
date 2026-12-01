@@ -1,5 +1,5 @@
 {
-    "apkUrl":  "https://github.com/tenmuniz/munizmaps-app/releases/download/1.2.1/MunizMaps-1.2.1.apk",
-    "notas":  "Correcao do fechamento ao iniciar a navegacao: o cartao da viagem e o servico do Android agora nao podem derrubar o app (se recusarem, a navegacao segue na tela), o recalculo de rota tem trava de 8 s e o roteador reaproveita memoria. Se o app ainda fechar, o Sobre mostra em que passo parou.",
-    "versao":  "1.2.1"
+    "apkUrl":  "https://github.com/tenmuniz/munizmaps-app/releases/download/1.2.2/MunizMaps-1.2.2.apk",
+    "notas":  "Se o app fechar ao iniciar a navegacao, ele agora abre a proxima vez em modo leve (sem 3D, sem baleias/boias, camera sem animacao) e depois em modo minimo. O Sobre mostra o passo exato onde fechou e a versao instalada.",
+    "versao":  "1.2.2"
 }
