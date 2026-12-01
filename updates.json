@@ -1,5 +1,5 @@
 {
-    "apkUrl":  "https://github.com/tenmuniz/munizmaps-app/releases/download/1.2.5/MunizMaps-1.2.5.apk",
-    "notas":  "O cartao da viagem agora comeca DESLIGADO. Configuracoes ganhou o botao Testar o cartao agora (5 s), que sobe o cartao sem mapa e sem rota: se o app fechar ali, o culpado esta provado.",
-    "versao":  "1.2.5"
+    "apkUrl":  "https://github.com/tenmuniz/munizmaps-app/releases/download/1.2.6/MunizMaps-1.2.6.apk",
+    "notas":  "Cartao da viagem refeito: notificacao padrao do Android, sem layout proprio, que era o que derrubava o app no HyperOS. Encerrar a viagem nao prende mais o app: a saida da navegacao e protegida passo a passo.",
+    "versao":  "1.2.6"
 }
